@@ -1,5 +1,6 @@
-![Hnefatafl](https://raw.githubusercontent.com/sabertoothlyon/portfolio/master/images/hnefatafl.jpg)
 # Hnefatafl
+
+![Hnefatafl](https://raw.githubusercontent.com/sabertoothlyon/portfolio/master/images/hnefatafl.jpg)
 
 The Viking game of kings, in four rulesets.
 
